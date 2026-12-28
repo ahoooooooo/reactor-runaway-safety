@@ -1,0 +1,295 @@
+{
+  "tangent_and_batch": {
+    "Tc_critical_K": 331.39737297960636,
+    "tangent_error_K": 5.684341886080802e-14,
+    "Tc_K": [
+      330,
+      345
+    ],
+    "peak_K": [
+      333.79735588514603,
+      425.5336170916406
+    ]
+  },
+  "cooling": {
+    "UA_restore_J_per_h_K": 1000000.0,
+    "disk_psig": 400,
+    "restore_h": [
+      null,
+      2,
+      3.5
+    ],
+    "end_h": [
+      3.6336501820390983,
+      24.0,
+      3.6845437981773026
+    ],
+    "peak_K": [
+      538.7941736606283,
+      484.24763583078635,
+      538.7178366122586
+    ],
+    "peak_atm": [
+      45.00000017363412,
+      4.4,
+      44.9999999477394
+    ],
+    "trial_endpoints": [
+      {
+        "request_h": 0.0,
+        "end_h": 24.0,
+        "cause": null
+      },
+      {
+        "request_h": 4.0,
+        "end_h": 3.6336501832150514,
+        "cause": "壓力"
+      },
+      {
+        "request_h": 2.0,
+        "end_h": 24.0,
+        "cause": null
+      },
+      {
+        "request_h": 3.0,
+        "end_h": 24.0,
+        "cause": null
+      },
+      {
+        "request_h": 3.5,
+        "end_h": 3.6845437981773026,
+        "cause": "壓力"
+      },
+      {
+        "request_h": 3.25,
+        "end_h": 24.0,
+        "cause": null
+      },
+      {
+        "request_h": 3.375,
+        "end_h": 4.186286646515582,
+        "cause": "壓力"
+      },
+      {
+        "request_h": 3.3125,
+        "end_h": 24.0,
+        "cause": null
+      },
+      {
+        "request_h": 3.34375,
+        "end_h": 24.0,
+        "cause": null
+      },
+      {
+        "request_h": 3.359375,
+        "end_h": 24.0,
+        "cause": null
+      },
+      {
+        "request_h": 3.3671875,
+        "end_h": 4.39532549113039,
+        "cause": "壓力"
+      },
+      {
+        "request_h": 3.36328125,
+        "end_h": 4.642220549422696,
+        "cause": "壓力"
+      },
+      {
+        "request_h": 3.361328125,
+        "end_h": 5.012551118125457,
+        "cause": "壓力"
+      },
+      {
+        "request_h": 3.3603515625,
+        "end_h": 24.0,
+        "cause": null
+      }
+    ],
+    "switch_balance": [
+      {
+        "restore_h": 2.0,
+        "Qg_J_per_h": 32603283.651831068,
+        "Qr_J_per_h": 111097635.83078638,
+        "slope_K_per_h": -6.229710490393279
+      },
+      {
+        "restore_h": 3.5,
+        "Qg_J_per_h": 240378260.32336205,
+        "Qr_J_per_h": 117606368.19179757,
+        "slope_K_per_h": 9.743800962822577
+      }
+    ],
+    "bracket_h": [
+      3.3603515625,
+      3.361328125
+    ],
+    "trials_h_and_failed": [
+      [
+        0.0,
+        false
+      ],
+      [
+        4.0,
+        true
+      ],
+      [
+        2.0,
+        false
+      ],
+      [
+        3.0,
+        false
+      ],
+      [
+        3.5,
+        true
+      ],
+      [
+        3.25,
+        false
+      ],
+      [
+        3.375,
+        true
+      ],
+      [
+        3.3125,
+        false
+      ],
+      [
+        3.34375,
+        false
+      ],
+      [
+        3.359375,
+        false
+      ],
+      [
+        3.3671875,
+        true
+      ],
+      [
+        3.36328125,
+        true
+      ],
+      [
+        3.361328125,
+        true
+      ],
+      [
+        3.3603515625,
+        false
+      ]
+    ],
+    "max_energy_residual_K": 2.2026824808563106e-12,
+    "readings": [
+      {
+        "K": 484,
+        "error_K": 0.1,
+        "earliest_h": 1.8799272634094863,
+        "latest_h": 1.9499272634094849,
+        "margin_low_min": 84.62545794543091,
+        "margin_high_min": 88.88405169543081,
+        "position": "界線之前"
+      },
+      {
+        "K": 488.94,
+        "error_K": 0.1,
+        "earliest_h": 3.3449272634094553,
+        "latest_h": 3.3749272634094547,
+        "margin_low_min": -0.8745420545672822,
+        "margin_high_min": 0.9840516954326795,
+        "position": "與界線重疊"
+      },
+      {
+        "K": 490,
+        "error_K": 0.1,
+        "earliest_h": 3.444927263409453,
+        "latest_h": 3.464927263409453,
+        "margin_low_min": -6.274542054567167,
+        "margin_high_min": -5.015948304567193,
+        "position": "界線之後"
+      }
+    ]
+  },
+  "sensitivity_and_class": {
+    "Tc_step_K": 2,
+    "C0_mol_m3_and_peak_Tc_K": [
+      [
+        1800.0,
+        342.0
+      ],
+      [
+        2200.0,
+        338.0
+      ]
+    ],
+    "MTSR_K": 483.9746031746032,
+    "TD24_K": 477.88094677652737,
+    "illustrative_MTT_K": [
+      433,
+      493.2
+    ],
+    "classes": [
+      4,
+      5
+    ]
+  },
+  "dosing": {
+    "limit_K": 373.15,
+    "feed_volume_m3": 1.0,
+    "boundary_h": 1.1338249796289661,
+    "flow_m3_h": 0.8819703375447248,
+    "profiles": [
+      {
+        "feed_h": 0.5,
+        "peak_MTSR_K": 407.6931270372493,
+        "peak_accumulation": 0.2820290829334881,
+        "stoessel_class": 4,
+        "max_mole_residual_mol": 1.1041265679523349e-09
+      },
+      {
+        "feed_h": 2.0,
+        "peak_MTSR_K": 365.3806398775025,
+        "peak_accumulation": 0.2088712549662861,
+        "stoessel_class": 1,
+        "max_mole_residual_mol": 1.596163201611489e-10
+      },
+      {
+        "feed_h": 1.13,
+        "peak_MTSR_K": 373.2416138998553,
+        "peak_accumulation": 0.16390619778208296,
+        "stoessel_class": 3,
+        "max_mole_residual_mol": 3.379227564437315e-09
+      },
+      {
+        "feed_h": 1.15,
+        "peak_MTSR_K": 372.7724959405826,
+        "peak_accumulation": 0.1620397324070162,
+        "stoessel_class": 1,
+        "max_mole_residual_mol": 3.48370576830348e-09
+      }
+    ],
+    "feed_checks": [
+      {
+        "label": "四捨五入",
+        "hours": 1.13,
+        "flow_m3_h": 0.8849557522123894,
+        "peak_K": 373.24161390002615,
+        "limit_K": 373.15,
+        "margin_K": -0.09161390002617509,
+        "meets_limit": false
+      },
+      {
+        "label": "滑桿向上取整",
+        "hours": 1.15,
+        "flow_m3_h": 0.8695652173913044,
+        "peak_K": 372.77249594075687,
+        "limit_K": 373.15,
+        "margin_K": 0.37750405924310826,
+        "meets_limit": true
+      }
+    ]
+  }
+}

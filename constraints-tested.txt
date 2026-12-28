@@ -1,0 +1,9 @@
+# Direct dependencies verified together under CPython 3.13 on Windows.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+dash==4.5.2
+dash-mantine-components==2.8.1
+plotly==7.2.0
+werkzeug==3.1.9
+pytest==9.2.0
